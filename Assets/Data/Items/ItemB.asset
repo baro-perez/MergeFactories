@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d31b59d0eb4d57418e0bcf01765f56e, type: 3}
+  m_Name: ItemB
+  m_EditorClassIdentifier: 
+  maxLevel: 6
+  typeId: B
+  levels:
+  - components: []
+  - components: []
+  - components:
+    - {fileID: 11400000, guid: 780107772cfbed14290c06e1c8aacbd6, type: 2}
+  - components:
+    - {fileID: 11400000, guid: cc3baf09576339a4ca39f1d9e7dff74a, type: 2}
+  - components:
+    - {fileID: 11400000, guid: cc3baf09576339a4ca39f1d9e7dff74a, type: 2}
+    - {fileID: 11400000, guid: 64cdf7d10d98e9940b77fbe24d4c26cd, type: 2}
+  - components:
+    - {fileID: 11400000, guid: cc3baf09576339a4ca39f1d9e7dff74a, type: 2}
+    - {fileID: 11400000, guid: 3c222e27314407e48a9e1e6f7cb07f99, type: 2}
+  - components:
+    - {fileID: 11400000, guid: cc3baf09576339a4ca39f1d9e7dff74a, type: 2}
+    - {fileID: 11400000, guid: 9ceca2d7b799a6440a39272c67a95598, type: 2}

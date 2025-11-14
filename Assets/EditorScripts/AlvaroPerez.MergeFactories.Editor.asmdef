@@ -1,0 +1,18 @@
+{
+    "name": "AlvaroPerez.MergeFactories.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:228b482da17f3034588872f55752bd1e"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

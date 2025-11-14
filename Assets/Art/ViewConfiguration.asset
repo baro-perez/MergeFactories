@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3de9b81baab0234491dfcebaa4a235c, type: 3}
+  m_Name: ViewConfiguration
+  m_EditorClassIdentifier: 
+  cellSize: {x: 1, y: 1}
+  itemPrefabDatas:
+  - itemId: A
+    prefabsPerLevel:
+    - {fileID: 5804060071334054982, guid: b87247525f039d74fb568cb0e372e9e5, type: 3}
+  - itemId: B
+    prefabsPerLevel:
+    - {fileID: 6330973032265699035, guid: 03b142897687bdd4286e577192996873, type: 3}
+  defaultItemPrefab: {fileID: 1613725455119387643, guid: 5fe111a49b047b043ad4853c1409180a, type: 3}
+  ghostDarken: 0.6
+  clickThreshold: 0.2
